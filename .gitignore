@@ -1,0 +1,20 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# IDE
+/.idea/
+/.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+
+# Composer
+composer.lock
+
+# PHPUnit
+.phpunit.result.cache
