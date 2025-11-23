@@ -1,5 +1,7 @@
 # Yandex ID OAuth PHP
 
+![Yandex ID/OAuth PHP SDK](https://github.com/user-attachments/assets/87227db6-8d98-4c00-961d-bfe82e174021)
+
 <p align="center">
   <a href="https://github.com/tigusigalpa/yandex-id-oauth-php">
     <img src="https://img.shields.io/badge/PHP-7.4%2B-blue.svg" alt="PHP Version">
@@ -59,17 +61,19 @@
 1. Перейдите в [консоль Яндекс OAuth](https://oauth.yandex.ru/)
 2. Нажмите кнопку **"+ Создать"**
 3. Во всплывающем окне укажите тип приложения:
-   - ✅ **Для авторизации пользователей** (рекомендуется для веб-сервисов)
-   - Для доступа к API или отладки
+    - ✅ **Для авторизации пользователей** (рекомендуется для веб-сервисов)
+    - Для доступа к API или отладки
 
 ### Шаг 2: Основная информация
 
 **Шаг 1/4:**
+
 - 📝 **Название вашего сервиса** — введите название вашего приложения
 - 🖼️ **Иконка сервиса** — прикрепите иконку (рекомендуется 128x128px)
 - 📧 **Почта для связи** — укажите контактный email
 
 **Шаг 2/4:**
+
 - 🌐 **Платформы приложений** — обязательно выберите **"Веб-сервисы"**
 - 🔗 **Redirect URI** — введите URL для перенаправления после авторизации:
   ```
@@ -93,14 +97,17 @@
 ### Шаг 4: Завершение
 
 **Шаг 4/4:**
+
 - ✅ Проверьте все введенные данные
 - ✅ Нажмите "Создать приложение"
 
 После создания вам будут выданы:
+
 - 🔑 **Client ID** — идентификатор клиента
 - 🔐 **Client Secret** — секретный ключ
 
-> 📖 **Документация:** Мы используем метод подтверждения через получение `code` из специального URL. [Подробнее в документации Яндекса](https://yandex.ru/dev/id/doc/ru/codes/code-url)
+> 📖 **Документация:** Мы используем метод подтверждения через получение `code` из специального
+> URL. [Подробнее в документации Яндекса](https://yandex.ru/dev/id/doc/ru/codes/code-url)
 
 ---
 
@@ -136,18 +143,19 @@
 
 `config/yandexid.php` управляется через `.env`:
 
-| Переменная | Описание | Пример |
-|------------|----------|--------|
-| `YANDEX_ID_CLIENT_ID` | ID вашего приложения | `your_client_id` |
-| `YANDEX_ID_CLIENT_SECRET` | Секретный ключ | `your_client_secret` |
-| `YANDEX_ID_REDIRECT_URI` | URL для редиректа | `https://your.app/callback/yandex` |
-| `YANDEX_ID_SCOPE` | Права доступа | `login:email login:info` |
-| `YANDEX_ID_FORCE_CONFIRM` | Принудительное подтверждение | `false` |
-| `YANDEX_ID_AUTH_BASE` | Базовый URL OAuth | `https://oauth.yandex.ru` |
-| `YANDEX_ID_USER_INFO_ENDPOINT` | URL информации о пользователе | `https://login.yandex.ru/info` |
-| `YANDEX_ID_USER_INFO_AUTH` | Тип авторизации | `OAuth` |
+| Переменная                     | Описание                      | Пример                             |
+|--------------------------------|-------------------------------|------------------------------------|
+| `YANDEX_ID_CLIENT_ID`          | ID вашего приложения          | `your_client_id`                   |
+| `YANDEX_ID_CLIENT_SECRET`      | Секретный ключ                | `your_client_secret`               |
+| `YANDEX_ID_REDIRECT_URI`       | URL для редиректа             | `https://your.app/callback/yandex` |
+| `YANDEX_ID_SCOPE`              | Права доступа                 | `login:email login:info`           |
+| `YANDEX_ID_FORCE_CONFIRM`      | Принудительное подтверждение  | `false`                            |
+| `YANDEX_ID_AUTH_BASE`          | Базовый URL OAuth             | `https://oauth.yandex.ru`          |
+| `YANDEX_ID_USER_INFO_ENDPOINT` | URL информации о пользователе | `https://login.yandex.ru/info`     |
+| `YANDEX_ID_USER_INFO_AUTH`     | Тип авторизации               | `OAuth`                            |
 
 **Пример `.env`:**
+
 ```env
 YANDEX_ID_CLIENT_ID=your_client_id
 YANDEX_ID_CLIENT_SECRET=your_client_secret

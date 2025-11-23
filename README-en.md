@@ -1,5 +1,7 @@
 # Yandex ID OAuth PHP
 
+![Yandex ID/OAuth PHP SDK](https://github.com/user-attachments/assets/87227db6-8d98-4c00-961d-bfe82e174021)
+
 <p align="center">
   <a href="https://github.com/tigusigalpa/yandex-id-oauth-php">
     <img src="https://img.shields.io/badge/PHP-7.4%2B-blue.svg" alt="PHP Version">
@@ -59,17 +61,19 @@
 1. Go to [Yandex OAuth Console](https://oauth.yandex.ru/)
 2. Click the **"+ Create"** button
 3. In the popup window, specify the application type:
-   - ✅ **For user authorization** (recommended for web services)
-   - For API access or debugging
+    - ✅ **For user authorization** (recommended for web services)
+    - For API access or debugging
 
 ### Step 2: Basic Information
 
 **Step 1/4:**
+
 - 📝 **Service name** — Enter your application name
 - 🖼️ **Service icon** — Attach an icon (recommended 128x128px)
 - 📧 **Contact email** — Specify contact email
 
 **Step 2/4:**
+
 - 🌐 **Application platforms** — Must select **"Web services"**
 - 🔗 **Redirect URI** — Enter the redirect URL after authorization:
   ```
@@ -93,14 +97,17 @@ Select necessary user data access permissions:
 ### Step 4: Completion
 
 **Step 4/4:**
+
 - ✅ Check all entered data
 - ✅ Click "Create application"
 
 After creation, you will receive:
+
 - 🔑 **Client ID** — client identifier
 - 🔐 **Client Secret** — secret key
 
-> 📖 **Documentation:** We use the confirmation method via `code` from a special URL. [More details in Yandex documentation](https://yandex.ru/dev/id/doc/ru/codes/code-url)
+> 📖 **Documentation:** We use the confirmation method via `code` from a special
+> URL. [More details in Yandex documentation](https://yandex.ru/dev/id/doc/ru/codes/code-url)
 
 ---
 
@@ -136,18 +143,19 @@ After creation, you will receive:
 
 `config/yandexid.php` is managed via `.env`:
 
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `YANDEX_ID_CLIENT_ID` | Your application ID | `your_client_id` |
-| `YANDEX_ID_CLIENT_SECRET` | Secret key | `your_client_secret` |
-| `YANDEX_ID_REDIRECT_URI` | Redirect URL | `https://your.app/callback/yandex` |
-| `YANDEX_ID_SCOPE` | Access permissions | `login:email login:info` |
-| `YANDEX_ID_FORCE_CONFIRM` | Force confirmation | `false` |
-| `YANDEX_ID_AUTH_BASE` | OAuth base URL | `https://oauth.yandex.ru` |
-| `YANDEX_ID_USER_INFO_ENDPOINT` | User info URL | `https://login.yandex.ru/info` |
-| `YANDEX_ID_USER_INFO_AUTH` | Authorization type | `OAuth` |
+| Variable                       | Description         | Example                            |
+|--------------------------------|---------------------|------------------------------------|
+| `YANDEX_ID_CLIENT_ID`          | Your application ID | `your_client_id`                   |
+| `YANDEX_ID_CLIENT_SECRET`      | Secret key          | `your_client_secret`               |
+| `YANDEX_ID_REDIRECT_URI`       | Redirect URL        | `https://your.app/callback/yandex` |
+| `YANDEX_ID_SCOPE`              | Access permissions  | `login:email login:info`           |
+| `YANDEX_ID_FORCE_CONFIRM`      | Force confirmation  | `false`                            |
+| `YANDEX_ID_AUTH_BASE`          | OAuth base URL      | `https://oauth.yandex.ru`          |
+| `YANDEX_ID_USER_INFO_ENDPOINT` | User info URL       | `https://login.yandex.ru/info`     |
+| `YANDEX_ID_USER_INFO_AUTH`     | Authorization type  | `OAuth`                            |
 
 **Example `.env`:**
+
 ```env
 YANDEX_ID_CLIENT_ID=your_client_id
 YANDEX_ID_CLIENT_SECRET=your_client_secret
